@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artist Management & Promotion</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #0f0f14; color: #ffffff; line-height: 1.6; }
+    header { padding: 60px 10%; background: linear-gradient(135deg, #6a00ff, #00d4ff); }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 60px; }
+    nav h1 { font-size: 24px; font-weight: 700; }
+    nav ul { list-style: none; display: flex; gap: 25px; }
+    nav ul li a { color: #fff; text-decoration: none; font-weight: 500; }
+    .hero { max-width: 600px; }
+    .hero h2 { font-size: 42px; margin-bottom: 20px; }
+    .hero p { margin-bottom: 30px; color: #eaeaea; }
+    .btn { padding: 12px 28px; background: #fff; color: #000; text-decoration: none; font-weight: 600; border-radius: 30px; }
+    section { padding: 80px 10%; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+    .card { background: #1b1b25; padding: 30px; border-radius: 16px; transition: transform 0.3s; }
+    .card:hover { transform: translateY(-10px); }
+    .card h3 { margin-bottom: 15px; }
+    .card p { color: #cfcfcf; }
+    .about { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; }
+    .about img { width: 100%; border-radius: 20px; }
+    footer { padding: 40px 10%; background: #09090d; text-align: center; color: #aaa; }
+    @media(max-width: 768px) {
+      .hero h2 { font-size: 32px; }
+      nav ul { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <h1>ARTIST LAB</h1>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h2>Artist Management, AR & Promotion</h2>
+    <p>We help artists grow their brand through strategic management, immersive AR experiences, and global promotion.</p>
+    <a href="#contact" class="btn">Work With Us</a>
+  </div>
+</header>
+
+<section id="services">
+  <h2 style="margin-bottom:40px;">Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Artist Management</h3>
+      <p>Career planning, brand development, contract negotiation, and long-term growth strategies.</p>
+    </div>
+    <div class="card">
+      <h3>AR Experiences</h3>
+      <p>Augmented reality filters, virtual performances, immersive fan engagement, and digital activations.</p>
+    </div>
+    <div class="card">
+      <h3>Promotion & Marketing</h3>
+      <p>Social media growth, PR campaigns, content strategy, and global audience reach.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <div>
+      <h2>About Us</h2>
+      <p>Artist Lab is a creative agency focused on elevating artists through technology and strategy. We combine traditional artist management with cutting-edge AR and modern promotion techniques.</p>
+    </div>
+    <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d" alt="Artist" />
+  </div>
+</section>
+
+<section id="contact">
+  <h2 style="margin-bottom:20px;">Contact Us</h2>
+  <p>Email: contact@artistlab.com</p>
+  <p>Instagram: @artistlab</p>
+</section>
+
+<footer>
+  <p>© 2025 Artist Lab. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
